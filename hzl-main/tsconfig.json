@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "node", // 关键：TypeScript 能识别 node 模块的类型
+    "esModuleInterop": true, // 兼容 CommonJS 模块（buffer 是 CommonJS 模块）
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM"]
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+
+./*/.vscode/*
+./*/.idea/*
+./*/node_modules
+/.vscode/*
+/.idea/*
+.idea
+hzl-main/.vscode
+hzl-system/.vscode
